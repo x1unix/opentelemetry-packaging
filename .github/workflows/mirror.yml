@@ -47,7 +47,7 @@ env:
 
 jobs:
   mirror:
-    if: github.repository == 'open-telemetry/opentelemetry-packaging'
+    if: github.repository == 'x1unix/opentelemetry-packaging' && github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-26.04
     permissions:
       contents: read
