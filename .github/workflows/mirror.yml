@@ -35,8 +35,8 @@ permissions: {}
 
 env:
   GOTOOLCHAIN: local
-  MIRROR_ORIGIN: https://downloadcontent.opensuse.org/repositories/home:/opentelemetry:/stable
-  MIRROR_FALLBACK_ORIGIN: https://download.opensuse.org/repositories/home:/opentelemetry:/stable
+  MIRROR_ORIGIN: https://downloadcontent.opensuse.org/repositories/home:/opentelemetry:/sandbox
+  MIRROR_FALLBACK_ORIGIN: https://download.opensuse.org/repositories/home:/opentelemetry:/sandbox
   MIRROR_REPOS: debian,ubuntu,rpm
   # The OBS project key; rotation requires updating this pin deliberately.
   MIRROR_KEY_FINGERPRINT: C6DFE6964C4E7BCBE833B6B1CFF387008A1A27DA
